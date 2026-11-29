@@ -8,23 +8,6 @@
 
 namespace LibSWBF2::Types
 {
-	Vector2::Vector2() : m_X(m_X), m_Y(m_Y) 
-	{
-		m_X = 0.0;
-		m_Y = 0.0;
-	}
-
-	Vector2::Vector2(const float x, const float y)
-	{
-		m_X = x;
-		m_Y = y;
-	}
-
-	Vector2::~Vector2()
-	{
-
-	}
-
 	void Vector2::WriteToStream(FileWriter& stream)
 	{
 		stream.WriteFloat(m_X);

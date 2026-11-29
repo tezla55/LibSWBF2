@@ -15,9 +15,8 @@ namespace LibSWBF2::Types
 	{
 		static const ChunkSize SIZE = sizeof(float) * 2;
 
-		Vector2();
-		Vector2(const float x, const float y);
-		~Vector2();
+		Vector2() = default;
+		Vector2(const float x, const float y) : m_X(x), m_Y(y) {}
 
 		void WriteToStream(FileWriter& stream);
 		void ReadFromStream(FileReader& stream);
